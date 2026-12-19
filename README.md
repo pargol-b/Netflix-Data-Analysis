@@ -1,4 +1,7 @@
 # Netflix Data Analysis
+## Dashboard Preview
+
+[View Netflix Dashboard (PDF)](Netflix_Content_Analysis.pdf)
 
 ## Project Overview
 This project explores Netflix movies and TV shows using Python and Power BI. It focuses on content distribution, genre analysis, IMDb ratings, popularity, and runtime trends across different decades.
@@ -51,6 +54,7 @@ Identification of highly rated movies and TV shows with genre and decade filters
 - Data Visualization
 - Business Intelligence
 - Interactive Dashboard Design
+
 
 ## Author
 Pargol Behbahani
